@@ -1,0 +1,15 @@
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/bin/Debug/net6.0/Week15OOP
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/bin/Debug/net6.0/Week15OOP.deps.json
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/bin/Debug/net6.0/Week15OOP.runtimeconfig.json
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/bin/Debug/net6.0/Week15OOP.dll
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/bin/Debug/net6.0/Week15OOP.pdb
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/obj/Debug/net6.0/Week15OOP.csproj.AssemblyReference.cache
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/obj/Debug/net6.0/Week15OOP.GeneratedMSBuildEditorConfig.editorconfig
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/obj/Debug/net6.0/Week15OOP.AssemblyInfoInputs.cache
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/obj/Debug/net6.0/Week15OOP.AssemblyInfo.cs
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/obj/Debug/net6.0/Week15OOP.csproj.CoreCompileInputs.cache
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/obj/Debug/net6.0/Week15OOP.dll
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/obj/Debug/net6.0/refint/Week15OOP.dll
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/obj/Debug/net6.0/Week15OOP.pdb
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/obj/Debug/net6.0/Week15OOP.genruntimeconfig.cache
+/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/obj/Debug/net6.0/ref/Week15OOP.dll

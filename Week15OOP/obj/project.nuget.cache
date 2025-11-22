@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "2U/QSTgHcmrhCmov1wA4YcvsIHwOI1+s4lFkr9QEYS+jnlfgurPF+eM26xNYWzUdC+CX05jxjLTIoNwulXfZdw==",
+  "success": true,
+  "projectFilePath": "/Users/viktoriakrusenvald/Projects/Week15OOP/Week15OOP/Week15OOP.csproj",
+  "expectedPackageFiles": [
+    "/Users/viktoriakrusenvald/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/viktoriakrusenvald/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.31/microsoft.netcore.app.host.osx-arm64.6.0.31.nupkg.sha512",
+    "/Users/viktoriakrusenvald/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}
